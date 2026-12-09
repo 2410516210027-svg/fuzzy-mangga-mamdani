@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Jika memakai kode ini, mohon sitasi sebagai berikut."
+title: "Simulasi Logika Fuzzy Metode Mamdani untuk Klasifikasi Tingkat Kematangan Mangga"
+type: software
+authors:
+  - family-names: Zahra
+    given-names: Aidah Aura
+  - family-names: Setiyawan
+    given-names: Bagus
+  - family-names: Baskara
+    given-names: Maulana
+  - family-names: Nasrudin
+    given-names: Muhammad
+  - family-names: Farida
+    given-names: Najwa
+license: MIT
+date-released: "2026-12-09"
